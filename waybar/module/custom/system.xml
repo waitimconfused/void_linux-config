@@ -12,6 +12,17 @@
 			</object>
 		</child>
 		<child>
+			<object class="GtkSeparatorMenuItem" id="delimiter1"/>
+		</child>
+		<child>
+			<object class="GtkMenuItem" id="reload-waybar">
+				<property name="label">Reload Waybar</property>
+			</object>
+		</child>
+		<child>
+			<object class="GtkSeparatorMenuItem" id="delimiter2"/>
+		</child>
+		<child>
 			<object class="GtkMenuItem" id="shutdown">
 				<property name="label">Shutdown</property>
 			</object>

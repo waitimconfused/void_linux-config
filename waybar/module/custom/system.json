@@ -5,10 +5,11 @@
 		"menu": "on-click",
 		"menu-file": "~/.config/waybar/module/custom/system.xml",
 		"menu-actions": {
-			"shutdown": "loginctl poweroff",
-			"reboot": "loginctl reboot",
 			"suspend": "loginctl suspend",
-			"hibernate": "loginctl hibernate"
+			"hibernate": "loginctl hibernate",
+			"reload-waybar": "pkill --full waybar --older 1; waybar",
+			"shutdown": "loginctl poweroff",
+			"reboot": "loginctl reboot"
 		}
 	}
 }

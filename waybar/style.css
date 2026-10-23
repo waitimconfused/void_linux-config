@@ -131,6 +131,13 @@ menuitem:hover {
 	background: #4E7B31;
 }
 
+separator {
+	background: #2E462B;
+	margin: 4px;
+	padding: 1px;
+	border-radius: 1px;
+}
+
 .drawer-child:last-child {
 	border-right: 2px solid #2E462B;
 	border-top-left-radius: 8px;
