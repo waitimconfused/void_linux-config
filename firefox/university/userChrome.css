@@ -127,7 +127,8 @@ tab[multiselected] .tab-background[selected] {
 }
 
 
-.urlbar-background {
+.urlbar-background,
+.urlbarView-background {
 	background-color: var(--custom-foreground) !important;
 }
 
@@ -156,6 +157,16 @@ tab[multiselected] .tab-background[selected] {
 
 .urlbarView {
 	color: var(--custom-primary) !important;
+}
+
+.urlbarView-url {
+	color: var(--custom-primary) !important;
+	opacity: 0.5;
+}
+
+.urlbarView-row[selected] .urlbarView-url {
+	color: var(--custom-foreground) !important;
+	opacity: 0.5;
 }
 
 .urlbarView-row[selected] {
