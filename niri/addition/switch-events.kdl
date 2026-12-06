@@ -1,3 +1,0 @@
-switch-events {
-		lid-close { spawn "notify-send" "Hello!"; }
-}

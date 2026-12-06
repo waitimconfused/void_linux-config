@@ -1,0 +1,16 @@
+spawn-at-startup "swaync"
+spawn-at-startup "pipewire"
+spawn-sh-at-startup "stasis"
+spawn-sh-at-startup "stasis tray"
+spawn-sh-at-startup "~/.config/swaybg/autoreload.sh"
+spawn-at-startup "waybar"
+
+spawn-at-startup "blueman-applet"
+
+spawn-sh-at-startup "tailscale systray --theme dark:nobg"
+
+spawn-sh-at-startup "sunsetr"
+spawn-sh-at-startup "brightnessctl set 100%"
+spawn-sh-at-startup "tailscale file get --loop ~/Downloads"
+spawn-sh-at-startup "pactl set-sink-volume @DEFAULT_SINK@ 25% && pactl set-sink-mute @DEFAULT_SINK@ 0"
+spawn-sh-at-startup "pactl set-source-volume @DEFAULT_SOURCE@ 100% && pactl set-sourse-mute @DEFAULT_SOURCE@ 1"

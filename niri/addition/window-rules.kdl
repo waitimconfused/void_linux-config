@@ -1,5 +1,6 @@
 window-rule {
 	geometry-corner-radius 8
+	clip-to-geometry true
 	draw-border-with-background false
 	tiled-state true
 	open-maximized-to-edges false
@@ -8,7 +9,7 @@ window-rule {
 	background-effect {
 		xray false
 		blur true
-	}
+    }
 
 	shadow {
 		off
@@ -17,7 +18,7 @@ window-rule {
 		offset x=0 y=2
 		draw-behind-window true
 		color "#00000064"
-	}
+    }
 
 	min-width 64
 	min-height 64
@@ -26,19 +27,45 @@ window-rule {
 }
 
 window-rule {
+	match is-floating=true
+	shadow {
+		on
+    }
+}
+
+window-rule {
 	match is-window-cast-target=true
 	border {
 		on
 		width 2
-		active-color "#BB334C"
-		inactive-color "#BB334C"
-		urgent-color "#BB334C"
-	}
+		active-color "#B250D9"
+		inactive-color "#B250D9"
+		urgent-color "#B250D9"
+    }
 }
 
 window-rule {
-	match app-id="steam" title=r#"^notification.*$"#
+	match app-id="Alacritty"
+	scroll-factor 1.5
+}
+window-rule {
+	match app-id="steam" title=r"^notification.*$"
 	default-floating-position x=16 y=16 relative-to="bottom-right"
+}
+
+window-rule {
+	match app-id="Spotify"
+	scroll-factor 0.3
+}
+
+window-rule {
+	match app-id="Code - OSS"
+	scroll-factor 0.6
+}
+
+window-rule {
+	match app-id="discord"
+	scroll-factor 0.3
 }
 
 window-rule {
@@ -49,46 +76,50 @@ window-rule {
 		opacity 0.9
 		background-effect {
 			blur true
-		}
-	}
+        }
+    }
 }
 
 window-rule {
-		match app-id="firefox" title="Picture-in-Picture"
-		open-floating true
-		open-focused false
-		default-floating-position x=16 y=16 relative-to="bottom-right"
+	match app-id="firefox" title="Picture-in-Picture"
+
+	match app-id="Chromium-browser"
+
+	open-floating true
+	open-focused false
+	default-floating-position x=16 y=16 relative-to="bottom-right"
 }
 
 window-rule {
-		match app-id="org.prismlauncher.PrismLauncher" title=r#"^Console window for .* Prism Launcher.*$"#
-		match app-id="org.prismlauncher.PrismLauncher" title=r#"^Download mods .* Prism Launcher.*$"#
-		open-floating true
+	match app-id="org.prismlauncher.PrismLauncher" title=r"^Console window for .* Prism Launcher.*$"
+	match app-id="org.prismlauncher.PrismLauncher" title=r"^Download mods .* Prism Launcher.*$"
+	open-floating true
 }
 
 window-rule {
-	match is-floating=true
-	shadow {
-		on
-	}
-}
-
-window-rule {
-	match title=r#"^Minecraft.*$"#
+	match title=r"^Minecraft.*$"
 	match app-id="com.mojang.minecraft"
 	open-fullscreen true
 	variable-refresh-rate true
 }
 
+window-rule {
+	match app-id="md.obsidian.Obsidian"
+	scroll-factor 0.5
+}
+
+window-rule {
+	match app-id="md.obsidian.Obsidian" title=r"^Settings - .* - Obsidian"
+
+	match app-id="md.obsidian.Obsidian" title=r"Community plugins - .* - Obsidian"
+	open-floating true
+}
+
 // Example: block out two password managers from screen capture.
 // (This example rule is commented out with a "/-" in front.)
 window-rule {
-	match app-id=r#"keepassxc"#
-	match app-id=r#"^*Secrets*$"#
+	match app-id=r"keepassxc"
+	match app-id=r"^*Secrets*$"
 
 	block-out-from "screen-capture"
-}
-window-rule {
-	geometry-corner-radius 8
-	clip-to-geometry true
 }

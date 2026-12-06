@@ -1,38 +1,39 @@
 binds {
 	Mod+Slash	{ show-hotkey-overlay; }
 
-	Mod+Space	hotkey-overlay-title="Show app launcher"	{ spawn-sh "pkill rofi || rofi -show drun"; }
-	Mod+Return	repeat=false hotkey-overlay-title="Open a Terminal (alacritty)"	{ spawn "alacritty"; }
+	Mod+Space hotkey-overlay-title="Show app launcher"	{ spawn-sh "pkill rofi || rofi -show drun"; }
+	XF86Search hotkey-overlay-title="Show app launcher" { spawn-sh "pkill rofi || rofi -show drun"; }
+	Mod+Return repeat=false hotkey-overlay-title="Open a Terminal (alacritty)"	{ spawn "alacritty"; }
+
+	Mod+L hotkey-overlay-title="Lock the Screen (swaylock)" repeat=false	{ spawn-sh "stasis trigger lock"; }
+	Mod+Shift+L hotkey-overlay-title="Sleep (stasis trigger suspend)" repeat=false	{ spawn-sh "stasis trigger lock; stasis trigger suspend"; }
+
+	XF86AudioRaiseVolume allow-when-locked=true	{ spawn-sh "pactl set-sink-volume @DEFAULT_SINK@ +5%"; }
+	XF86AudioLowerVolume allow-when-locked=true	{ spawn-sh "pactl set-sink-volume @DEFAULT_SINK@ -5%"; }
+	XF86AudioMute allow-when-locked=true	{ spawn-sh "pactl set-sink-mute @DEFAULT_SINK@ toggle"; }
+
+	XF86AudioMicMute allow-when-locked=true	{ spawn-sh "pactl set-source-mute @DEFAULT_SOURCE@ toggle"; }
 	
-	Mod+L		hotkey-overlay-title="Lock the Screen (swaylock)"	repeat=false	{ spawn "swaylock"; }
-	Mod+Shift+L	hotkey-overlay-title="Sleep (loginctl suspend)"		repeat=false	{ spawn "sh" "-c" "loginctl suspend"; }
+	Shift+XF86AudioRaiseVolume allow-when-locked=true	{ spawn-sh "pactl set-source-volume @DEFAULT_SOURCE@ +5%"; }
+	Shift+XF86AudioLowerVolume allow-when-locked=true	{ spawn-sh "pactl set-source-volume @DEFAULT_SOURCE@ -5%"; }
 
-	XF86AudioRaiseVolume	allow-when-locked=true	{ spawn-sh "pactl set-sink-volume @DEFAULT_SINK@ +5%"; }
-	XF86AudioLowerVolume	allow-when-locked=true	{ spawn-sh "pactl set-sink-volume @DEFAULT_SINK@ -5%"; }
-	XF86AudioMute			allow-when-locked=true	{ spawn-sh "pactl set-sink-mute @DEFAULT_SINK@ toggle"; }
-
-	XF86AudioMicMute			allow-when-locked=true	{ spawn-sh "pactl set-source-mute @DEFAULT_SOURCE@ toggle"; }
-	
-	Shift+XF86AudioRaiseVolume	allow-when-locked=true	{ spawn-sh "pactl set-source-volume @DEFAULT_SOURCE@ +5%"; }
-	Shift+XF86AudioLowerVolume	allow-when-locked=true	{ spawn-sh "pactl set-source-volume @DEFAULT_SOURCE@ -5%"; }
-
-	XF86AudioPlay				allow-when-locked=true	{ spawn-sh "playerctl play-pause"; }
+	XF86AudioPlay allow-when-locked=true	{ spawn-sh "playerctl play-pause"; }
 	Shift+XF86AudioMute allow-when-locked=true	{ spawn-sh "playerctl play-pause"; }
 
-	XF86AudioStop				allow-when-locked=true	{ spawn-sh "playerctl stop"; }
-	XF86AudioPrev				allow-when-locked=true	{ spawn-sh "playerctl previous"; }
-	XF86AudioNext				allow-when-locked=true	{ spawn-sh "playerctl next"; }
+	XF86AudioStop allow-when-locked=true	{ spawn-sh "playerctl stop"; }
+	XF86AudioPrev allow-when-locked=true	{ spawn-sh "playerctl previous"; }
+	XF86AudioNext allow-when-locked=true	{ spawn-sh "playerctl next"; }
 
-	Alt+XF86AudioRaiseVolume	allow-when-locked=true	{ spawn-sh "playerctl next"; }
-	Alt+XF86AudioLowerVolume	allow-when-locked=true	{ spawn-sh "playerctl previous"; }
+	Alt+XF86AudioRaiseVolume allow-when-locked=true	{ spawn-sh "playerctl next"; }
+	Alt+XF86AudioLowerVolume allow-when-locked=true	{ spawn-sh "playerctl previous"; }
 
-	XF86MonBrightnessUp		allow-when-locked=true	cooldown-ms=100	{ spawn-sh "brightnessctl set +5%"; }
-	XF86MonBrightnessDown	allow-when-locked=true	cooldown-ms=100	{ spawn-sh "brightnessctl set 5%-"; }
+	XF86MonBrightnessUp allow-when-locked=true cooldown-ms=100	{ spawn-sh "brightnessctl set +5%"; }
+	XF86MonBrightnessDown allow-when-locked=true cooldown-ms=100	{ spawn-sh "brightnessctl set 5%-"; }
 
-	Mod+O	repeat=false	{ toggle-overview; }
-	Mod+Q	repeat=false	{ close-window; }
+	Mod+O repeat=false	{ toggle-overview; }
+	Mod+Q repeat=false	{ close-window; }
 
-	Mod+N	repeat=false	hotkey-overlay-title="Toggle Notification Layer (swaync)"		{ spawn-sh "swaync-client -R -rs && swaync-client -t"; }
+	Mod+N repeat=false hotkey-overlay-title="Toggle Notification Layer (swaync)"		{ spawn-sh "swaync-client -R -rs && swaync-client -t"; }
 
 	Mod+Left	{ focus-column-left; }
 	Mod+Down	{ focus-window-down; }
@@ -58,28 +59,34 @@ binds {
 	Mod+Ctrl+Shift+Left		{ move-window-to-monitor-left; }
 	Mod+Ctrl+Shift+Right	{ move-window-to-monitor-right; }
 
-	Mod+F			repeat=false	{ fullscreen-window; }
-	Mod+Shift+F		repeat=false	{ maximize-column; }
-	Mod+Alt+F			repeat=false { toggle-windowed-fullscreen; }
+	Mod+F repeat=false	{ fullscreen-window; }
+	Mod+Shift+F repeat=false	{ spawn-sh "niri msg action maximize-column; niri msg action reset-window-height"; }
+	Mod+Alt+F repeat=false { toggle-windowed-fullscreen; }
 
-	Mod+R			cooldown-ms=200	{ switch-preset-column-width; }
-	Mod+Shift+R		cooldown-ms=200	{ switch-preset-window-height; }
+	Mod+R cooldown-ms=200	{ switch-preset-column-width; }
+	Mod+Shift+R cooldown-ms=200	{ switch-preset-window-height; }
 
-	Mod+Minus	cooldown-ms=100	{ set-column-width "-10%"; }
-	Mod+Equal	cooldown-ms=100	{ set-column-width "+10%"; }
+	Mod+Minus cooldown-ms=100	{ set-column-width "-10%"; }
+	Mod+Equal cooldown-ms=100	{ set-column-width "+10%"; }
 
-	Mod+Shift+Minus	{ set-window-height "-10%"; }
-	Mod+Shift+Equal	{ set-window-height "+10%"; }
+	Mod+Shift+Minus cooldown-ms=100	{ set-window-height "-10%"; }
+	Mod+Shift+Equal cooldown-ms=100	{ set-window-height "+10%"; }
 
-	Mod+Shift+Space	repeat=false	{ toggle-window-floating; }
+	Mod+Shift+Space repeat=false	{ toggle-window-floating; }
 
-	Mod+T	repeat=false	{ toggle-column-tabbed-display; }
+	Mod+T repeat=false	{ toggle-column-tabbed-display; }
 
-	Print		{ screenshot; }
-	Ctrl+Print	{ screenshot-screen; }
-	Alt+Print	{ screenshot-window; }
+	Print		{ screenshot show-pointer=false; }
+	Ctrl+Print	{ screenshot-screen show-pointer=false; }
+	Alt+Print	{ screenshot-window show-pointer=false; }
 
-	Mod+Alt+Q	{ quit; }
+	Mod+Alt+Q hotkey-overlay-title="Exit Niri" { quit; }
 
-	Mod+P	repeat=false	{ spawn-sh "~/.config/niri/script/sunsetr-cycle.sh"; }
+	XF86PowerOff { spawn-sh "stasis trigger dpms; stasis trigger lock_screen; stasis trigger suspend"; }
+
+	Mod+P repeat=false { spawn-sh "wl-mirror $(niri msg --json focused-output | jq -r .name)"; }
+}
+
+input {
+	disable-power-key-handling
 }

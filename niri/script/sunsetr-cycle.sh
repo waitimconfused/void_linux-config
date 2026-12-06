@@ -30,7 +30,7 @@ esac
 
 echo "'$SUNSETR_PRESET' -> '$NEW_SUNSETR_PRESET'"
 
-if [ "$SUNSETR_PRESET" == "$NEW_SUNSETR_PRESET" ]; then
+if [ "$SUNSETR_PRESET" = "$NEW_SUNSETR_PRESET" ]; then
 	echo "Change is redundant; ignoring"
 	exit 0
 fi
