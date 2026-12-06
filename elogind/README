@@ -1,0 +1,4 @@
+# Simlink info
+
+From: `~/.config/elogind`
+To: `/etc/elogind`
