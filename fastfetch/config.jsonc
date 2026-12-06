@@ -23,7 +23,9 @@
 		"separator",
 		"memory",
 		"swap",
-		"disk"
+		"disk",
+		"break",
+		"colors"
 	],
 	"display": {
 		"separator": " → ",
