@@ -1,56 +1,53 @@
 :root {
-	--border-radius: 22px;
-	--cc-bg: transparent;
+	--border-radius: 4px;
 
-	--widget-background: #112717;
-	--noti-bg-alpha: 0.6;
+	--background: #112717E6;
+	--text: #AAE8B6;
+	--accent: #4E7B31;
+	--warning: #BB334CE6;
+	--disabled: #2E462B;
 
-	--padding: calc(var(--border-radius) / 2);
 }
 
 .control-center {
-	border-radius: 0;
-}
-
-.widgets > .widget,
-.widget-mpris > carouselindicatordots,
-.widget-mpris > box > button {
-	background: var(--widget-background);
-	border-radius: var(--border-radius);
-	padding: calc(var(--border-radius) / 2);
-	border: var(--border);
-}
-
-.control-center-list-placeholder {
-	padding: var(--border-radius);
+	background-color: var(--background);
+	border-radius: 8px;
+	border: 2px solid var(--accent);
+	font-family: "JetBrains Mono";
+	color: var(--text);
+	/* box-shadow: 0 2px 8px 0 #00000064; */
 }
 
 .notification-group {
 	border-radius: var(--border-radius);
-	padding: 8px;
+	border: none;
+	padding: 0;
+	background-color: transparent;
 }
 
 .widget.widget-mpris {
-	background: transparent;
 	border-radius: 0;
 	padding: 0;
 	border: none;
+	border-bottom: 2px solid var(--disabled);
 }
 .widget.widget-mpris > carouselindicatordots {
-	--dots-padding: 4px;
-	padding: var(--dots-padding);
-	padding-left: var(--dots-padding);
+	--dots-padding: 16px;
+	padding: 4px var(--dots-padding);
 	padding-right: calc(6px + var(--dots-padding));
 	margin: 0;
-	margin-top: var(--padding);
+	margin-top: 0;
 }
+
+.widget-mpris > box > button {
+	border: 2px solid var(--accent);
+}
+
 .widget-mpris > box > button:hover {
-	background: rgba(46, 46, 46, 1);
+	background: var(--accent);
 }
 .widget-mpris-player {
 	box-shadow: none;
-	border: var(--border);
-	margin: 0 var(--padding);
 }
 .widget-mpris-player:only-child {
 	margin: 0;
