@@ -7,6 +7,8 @@ bindings = [
 	{ key = "C", mods = "Control|Shift", action = "Copy" },
 	{ key = "V", mods = "Control|Shift", action = "Paste" },
 
+	{ key = "G", mods="Control", action = "ToggleViMode" }
+
 	#  key = "=", mods = "Control", action = "IncreaseFontSize" },
 	# { key = "-", mods = "Control", action = "DecreaseFontSize" },
 	# { key = "0", mods = "Control", action = "ResetFontSize" }

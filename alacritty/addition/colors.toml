@@ -1,7 +1,7 @@
 [colors]
 
 cursor = { text ="CellBackground", cursor = "CellForeground" }
-selection = { text = "CellForeground", background = "#4E7B31" }
+selection = { text = "CellForeground", background = "#6DB47C" }
 
 [colors.primary]
 background="#112717"
