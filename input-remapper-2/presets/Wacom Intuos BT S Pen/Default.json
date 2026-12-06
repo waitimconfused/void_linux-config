@@ -1,0 +1,75 @@
+[
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 331,
+                "origin_hash": "c2d2630006a9ce65c105986919446d28"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Alt_L+e",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 332,
+                "origin_hash": "c2d2630006a9ce65c105986919446d28"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Alt_L+p",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 256,
+                "origin_hash": "a2b25c03fc73732fae6b5db3d2475db6"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Alt_L+0",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 257,
+                "origin_hash": "a2b25c03fc73732fae6b5db3d2475db6"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Alt_L+1",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 258,
+                "origin_hash": "a2b25c03fc73732fae6b5db3d2475db6"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Control_L+z",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 259,
+                "origin_hash": "a2b25c03fc73732fae6b5db3d2475db6"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "Control_L+Shift_L+z",
+        "mapping_type": "key_macro",
+        "release_combination_keys": false
+    }
+]

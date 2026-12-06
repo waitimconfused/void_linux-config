@@ -1,6 +1,0 @@
-{
-    "version": "2.2.1",
-    "autoload": {
-        "Wacom Intuos S Pen": "Drawing Tablet"
-    }
-}
