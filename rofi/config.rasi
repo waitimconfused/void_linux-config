@@ -42,23 +42,7 @@ configuration {
 		display-name: "";
 	}
 
-	todo {
-		display-name: "";
-		fallback-icon: "zim";
-	}
-
-	system {
-		display-name: "";
-		fallback-icon: "sys";
-	}
-
 	font: "Symbols Nerd Font, JetBrains Mono 12";
-
-	timeout {
-		delay:  10;
-		action: "kb-cancel";
-	}
-
 
 	kb-element-next: "";
 	kb-element-prev: "";
@@ -71,8 +55,7 @@ configuration {
 		"drun",
 		"window",
 		"calc",
-		"filebrowser",
-		"system"
+		"filebrowser"
 	];
 }
 

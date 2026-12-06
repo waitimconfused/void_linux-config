@@ -29,10 +29,15 @@
 * {
 	/* Theme Colours */
 	custom-background: #112717;
-	custom-foreground: #AAE8B6;
+	custom-text: #AAE8B6;
+	custom-accent: #4E7B31;
+	custom-warning: #BB334C;
+	custom-disabled: #2E462B;
+
+
 	custom-black: #203F27;
-	custom-red: #BB334C;
-	custom-green: #4E7B31;
+	custom-red: @custom-warning;
+	custom-green: @custom-accent;
 	custom-yellow: #8F631C;
 	custom-blue: #296DBD;
 	custom-magenta: #9837BD;
@@ -42,16 +47,16 @@
 	/* ROFI Color Theme */
 	background:			@custom-background;
 	background-color:	@background;
-	foreground:			@custom-foreground;
+	foreground:			@custom-text;
 	border-color:		@foreground;
 	separatorcolor:		@custom-black;
-	scrollbar-handle:	@custom-foreground;
+	scrollbar-handle:	@custom-text;
 
 	normal-background:				@custom-background;
-	normal-foreground:				@custom-foreground;
-	alternate-normal-background:	@custom-foreground;
+	normal-foreground:				@custom-text;
+	alternate-normal-background:	@custom-text;
 	alternate-normal-foreground:	@custom-background;
-	selected-normal-background:		@custom-green;
+	selected-normal-background:		@custom-accent;
 	selected-normal-foreground:		@custom-background;
 
 	active-background:				@custom-red;
@@ -70,11 +75,13 @@
 }
 
 window {
-	height: 465px;
+	height: 470px;
 	background-color: #112717E6;
 	padding: 8;
-  border-radius: 8px;
-	anchor: center;
+	border: 2px;
+	border-color: @custom-accent;
+	border-radius: 8px;
+	location: center;
 }
 
 
@@ -91,28 +98,28 @@ inputbar {
 	padding: 0 0 8px 0;
 	margin: 0 0 4px 0;
 	background-color: transparent;
-	border: 0px 0px 1px 0px;
-	border-color: @custom-foreground;
+	border: 0px 0px 2px 0px;
+	border-color: @custom-disabled;
 	children: [ prompt, entry, case-indicator, mode-switcher ];
 }
 
 prompt {
 	spacing: 0;
 	text-color: @custom-background;
-	background-color: @custom-green;
+	background-color: @custom-accent;
 	border-radius: 8px;
 	padding: 4px 12px 4px 12px;
 	border: 2px;
 	min-width: 100px;
 	vertical-align: 0.5;
 	horizontal-align: 0.5;
-	border-color: @custom-green;
+	border-color: @custom-accent;
 }
 
 entry {
 	placeholder: "Search...";
 	spacing: 0;
-	text-color: @custom-foreground;
+	text-color: @custom-text;
 	background-color: transparent;
 	padding: 6px;
 }
@@ -136,13 +143,13 @@ button {
 	width: 40px;
 	border: 2px;
 	background-color: transparent;
-	border-color: @custom-green;
-	text-color: @custom-foreground;
+	border-color: @custom-accent;
+	text-color: @custom-text;
 	border-radius: 8px;
 	text-align: center;
 }
 button.selected {
-	background-color: @custom-green;
+	background-color: @custom-accent;
 	text-color: @custom-background;
 }
 
@@ -150,7 +157,7 @@ button.selected {
 
 message {
 	border: 0px 0px 1px 0px;
-	border-color: @custom-foreground;
+	border-color: @custom-text;
 	margin: -6px 0 4px 0;
 	background-color: transparent;
 	padding: 8px 4px;
@@ -162,7 +169,7 @@ error-message {
 }
 
 textbox {
-	text-color: @custom-foreground;
+	text-color: @custom-text;
 	background-color: transparent;
 	border: 0px;
 }
@@ -182,12 +189,12 @@ listview {
 element {
 	padding: 8px;
 	border-radius: 8px;
-	text-color: @custom-foreground;
+	text-color: @custom-text;
 	background-color: transparent;
 	children: [ element-icon, element-text ];
 }
 element.selected {
-	background-color: @custom-green;
+	background-color: @custom-accent;
 	text-color: @custom-background;
 }
 
