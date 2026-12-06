@@ -24,8 +24,8 @@
 !fastfetch
 !fastfetch/**
 
-!input-remapper
-!input-remapper/**
+!input-remapper-2
+!input-remapper-2/**
 
 !swaync
 !swaync/**
@@ -47,3 +47,24 @@
 
 !.vscode
 !.vscode/**
+
+!elogind
+!elogind/**
+
+!acpi
+!acpi/**
+
+!tlp
+!tlp/**
+
+!xdg-desktop-portal
+!xdg-desktop-portal/**
+
+!pipewire
+!pipewire/**
+
+!wireplumber
+!wireplumber/**
+
+!swaybg
+!swaybg/**
