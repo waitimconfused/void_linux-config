@@ -1,0 +1,43 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"type": "object",
+	"additionalProperties": false,
+	"properties": {
+
+		"$schema": {
+			"type": "string",
+			"required": false
+		},
+
+		"color": {
+			"type": "string",
+			"required": false
+		},
+
+		"image": {
+			"type": "object",
+			"required": false,
+			"additionalProperties": false,
+			"properties": {
+
+				"source": {
+					"type": "string",
+					"required": true
+				},
+
+				"mode": {
+					"type": "string",
+					"required": true,
+					"enum": [ "stretch", "fit", "fill", "center", "tile", "solid_color" ]
+				}
+
+			}
+		},
+
+		"output": {
+			"type": "string",
+			"required": false
+		}
+
+	}
+}

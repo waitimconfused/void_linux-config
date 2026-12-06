@@ -1,0 +1,12 @@
+{
+	"$schema": "./schema.json",
+	
+	"color": "#000000",
+
+	"image": {
+		"source": "~/Wallpapers/Townscaper-Green.png",
+		"mode": "fill"
+	}
+
+}
+
