@@ -3,7 +3,7 @@
 		"exec": "~/.config/waybar/script/sunsetr.sh",
 		"restart-interval": 5,
 		"return-type": "json",
-		"format": "<span foreground='#4E7B31' size='large'>{icon}</span> {text}",
+		"format": "<span foreground='#4E7B31' size='large'>{icon}</span>",
 		"format-icons": {
 			"day": "󰖨",
 			"night": "󰽥",

@@ -3,6 +3,9 @@
 		"format": "{title}",
 		"show-empty": false,
 		"separate-outputs": true,
-		"expand": true
+		"expand": true,
+		"rewrite": {
+				"^(.{40}).*$": "$1..."
+		}
 	}
 }

@@ -19,8 +19,8 @@ show() {
 
 	if [ "$(echo $status | jq --raw-output .BackendState)" = "Stopped" ]; then
 		echo "{\
-				\"text\": \"\",\
-				\"tooltip\": \"\"\
+				\"text\": \"<span foreground='$colour_disabled' size='large'></span>\",\
+				\"tooltip\": \"TAILSCALE\n\nDisconnected\"\
 			}"
 		return
 	fi
@@ -46,15 +46,13 @@ show() {
 		return
 	fi
 
-	string="<span foreground='#4E7B31' size='large'> </span> $network_name"
+	string="<span foreground='$colour_primary' size='large'> </span> $network_name"
 
 	echo "{
 		\"text\": \"$string\",
 		\"tooltip\": \"TAILSCALE\n\nNetwork: $network_name\n\nHost: $host_name\nIPv4: $host_ipv4\n\nExit Node: $exit_node_name\"
 	}"
 }
-
-trap "show" USR1
 
 while true; do
 	message="$(show)"

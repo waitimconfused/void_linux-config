@@ -1,7 +1,7 @@
 {
 	"layer": "top",
 	"position": "top",
-	"height": 42,
+	"height": 0,
 
 	"start_hidden": false,
 
@@ -24,11 +24,11 @@
 	],
 	"modules-right": [
 		"tray",
+		"bluetooth",
 		"group/pulseaudio",
 		"group/backlight",
 		"network",
 		"custom/tailscale",
-		"bluetooth",
 		"custom/battery"
 	]
 }

@@ -2,14 +2,13 @@
 	"niri/workspaces": {
 		"format": "{value}",
 		"on-click": "activate",
-		"display-condition": "only-populated",
-		"hide-empty": true,
+		"display-condition": "keep-named",
 		"enable": true,
-		"sort-by-name": true,
-		"workspace-taskbar": {
-			"enable": true,
-			"icon-size": 18
-		},
-		"enable-bar-scroll": true
+		"hide-empty": false,
+		"sort-by-name": false,
+		"enable-bar-scroll": false,
+		"format-icons": {
+			"gaming": "G"
+		}
 	}
 }

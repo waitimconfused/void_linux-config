@@ -8,7 +8,6 @@
 		},
 		"modules": [
 			"custom/system",
-			"inhibitor",
 			"cpu",
 			"memory",
 			"disk",

@@ -3,6 +3,8 @@
 		"exec": "~/.config/waybar/script/tailscale.sh",
 		"return-type": "json",
 		"restart-interval": 5,
-		"format": "{text}"
+		"format": "{text}",
+		"on-click": "pkill -SIGRTMIN+8 waybar",
+		"signal": 8
 	}
 }

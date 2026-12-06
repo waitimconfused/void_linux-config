@@ -1,9 +1,6 @@
 {
 	"tray": {
 		"icon-size": 15,
-		"spacing": 10,
-		"icons": {
-			"tailscale": "tailscale-systray"
-		}
+		"spacing": 10
 	}
 }

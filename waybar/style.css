@@ -1,11 +1,12 @@
 * {
-	font-family: "JetBrains Mono", "Symbols Nerd Font";
+	font-family: "JetBrains Mono", "Symbols Nerd Font", "Noto Emoji";
 	font-size: 14px;
 	min-height: 0;
 }
 
-window#waybar {
-	background: rgba(17, 39, 23, 0.9);
+window {
+	background: rgba(17, 39, 23, 0.902);
+	/* background: transparent; */
 	color: #AAE8B6;
 	border: 8px solid transparent;
 	border-radius: 8px;
@@ -13,45 +14,20 @@ window#waybar {
 
 label {
 	margin: 0 12px;
-}
-
-#niri {
-	margin-left: 0;
-}
-
-#clock {
 	color: #AAE8B6;
 }
 
-#pulseaudio {
-	color: #AAE8B6;
-}
-
-#backlight {
-	color: #AAE8B6;
-}
-
-#network {
-	color: #AAE8B6;
-}
-
-#network.disconnected {
-	color: #AAE8B6;
-}
-
-#battery {
-	color: #AAE8B6;
-}
-
-window#waybar>:last-child {
-  margin-right: 2px;
-}
+/* window > box > box {
+	padding: 0 4px;
+	border-radius: 8px;
+	background: rgba(17, 39, 23, 0.902);
+} */
 
 #tray {
-		background: #2E462B;
-		border-radius: 8px;
-		margin: 8px 4px;
-		padding: 4px 4px;
+	background: #2E462B;
+	border-radius: 8px;
+	margin: 8px 4px;
+	padding: 4px 4px;
 }
 #tray>.passive {
 	-gtk-icon-effect: dim;
@@ -67,21 +43,16 @@ tooltip {
 	border-radius: 6px;
 }
 
-tooltip label {
-	color: #AAE8B6;
-}
-
 #workspaces {
   margin: 0 8px;
 }
 
 #workspaces button {
-  padding: 0px;
-  margin: 11px 4px;
+  padding: 2px 16px;
+  margin: 8px 4px;
   min-height: 0;
   min-width: 0;
   border-radius: 0;
-  color: #AAE8B6;
   box-shadow: none;
   border: none;
   background: #2E462B;
@@ -89,8 +60,11 @@ tooltip label {
 }
 
 #workspaces button label {
-	margin: 0 16px;
+	margin: 0 0;
+	min-height: 0;
+	min-width: 0;
 	text-shadow: none;
+	transition: margin 100ms ease-out;
 }
 
 #workspaces button.empty {
@@ -125,6 +99,12 @@ menu {
 
 menuitem {
 	border-radius: 4px;
+}
+
+menuitem:disabled label {
+	color: #2E462B;
+	font-weight: bold;
+	opacity: 1;	
 }
 
 menuitem:hover {

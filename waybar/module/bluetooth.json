@@ -1,9 +1,8 @@
 {
 	"bluetooth": {
-		"format": "<span foreground='#4E7B31' size='large'>󰂯</span> {status}",
-		"format-connected": "<span foreground='#4E7B31' size='large'>󰂯</span> {device_alias}",
-		"format-connected-battery": "<span foreground='#4E7B31' size='large'>󰂯</span> {device_alias} {icon}",
-		"format-icons": [ " ", " ", " ", " ", " " ],
+		"format": "<span foreground='#2E462B' size='large'>󰂯</span>",
+		"format-disabled": "<span foreground='#2E462B' size='large'>󰂲</span>",
+		"format-connected": "<span foreground='#4E7B31' size='large'>󰂱</span>",
 
 		"tooltip-format": "BLUETOOTH\n\nMaster: {controller_alias} ({controller_address})",
 		"tooltip-format-connected": "BLUETOOTH\n\nMaster: {controller_alias} ({controller_address})\nDevices:\n{device_enumerate}",

@@ -1,9 +1,8 @@
 {
 	"network": {
-		// "interface": "wlp2s0",
 		"format": "<span foreground='#4E7B31' size='large'>{icon}</span>",
 		"format-wifi": "<span foreground='#4E7B31' size='large'>{icon}</span> {essid}",
-		"format-ethernet": "<span foreground='#4E7B31' size='large'>{icon}</span> {ipaddr}",
+		"format-ethernet": "<span foreground='#4E7B31' size='large'>󰈀</span> {ipaddr}",
 		"format-disconnected": "<span foreground='#4E7B31' size='large'>󰤮 </span> none",
 		"format-icons": [ "󰤯", "󰤟", "󰤢", "󰤨" ],
 		"on-click": "gtk-launch nmtui",

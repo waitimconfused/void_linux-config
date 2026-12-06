@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+	<object class="GtkMenu" id="menu">
+
+		<child>
+			<object class="GtkMenuItem" id="rofi-drun">
+				<property name="label">Launch Rofi</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="niri-toggle-overview">
+				<property name="label">Toggle Overview</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="waybar-reload">
+				<property name="label">Reload Waybar</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkSeparatorMenuItem"/>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem">
+				<property name="label">Session</property>
+				<property name="sensitive">false</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="session-lock">
+				<property name="label">Lock Screen</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="session-suspend">
+				<property name="label">Suspend</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="session-hibernate">
+				<property name="label">Hibernate</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="session-quit">
+				<property name="label">Exit Niri</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkSeparatorMenuItem"/>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem">
+				<property name="label">System</property>
+				<property name="sensitive">false</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="system-shutdown">
+				<property name="label">Shutdown</property>
+			</object>
+		</child>
+
+		<child>
+			<object class="GtkMenuItem" id="system-reboot">
+				<property name="label">Reboot</property>
+			</object>
+		</child>
+
+	</object>
+</interface>

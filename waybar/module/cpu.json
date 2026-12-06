@@ -2,7 +2,7 @@
   "cpu": {
     "interval": 10,
     "format": "<span foreground='#4E7B31' size='large'> </span> {usage}%",
-    "tooltip-format": "CPU\n\nUsage: {usage}\nLoad: {load}%",
+    "tooltip-format": "CPU\n\nUsage: {usage}%\nLoad: {load}%\nFrequency: {avg_frequency} GHz [ {min_frequency} -> {max_frequency} ]",
     "max-length": 10
   }
 }
