@@ -11,8 +11,8 @@ default:
   monitor_media true
   ignore_remote_media false
 
-  suspend_inhibit_media [ ]
-  inhibit_apps [ "discord" ]
+  suspend_inhibit_media [ "spotify" ]
+  inhibit_apps [ "discord", "spotify" ]
   suspend_inhibit_apps [ ]
 
   lid_close_action "~/.config/stasis/close-lid.sh"
@@ -27,11 +27,11 @@ default:
 
     lock_screen:
       timeout 10
-      command "playerctl pause && swaylock"
+      command "~/.config/stasis/playerctl-pause.sh; swaylock"
     end
 
     suspend:
-      timeout 10 # seconds after lock
+      timeout 10
       command "loginctl suspend"
     end
   end
@@ -46,7 +46,7 @@ default:
 
     lock_screen:
       timeout 10
-      command "swaylock"
+      command "~/.config/stasis/playerctl-pause.sh; swaylock"
     end
 
     suspend:
