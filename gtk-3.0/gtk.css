@@ -1,0 +1,9 @@
+@binding-set DisableEmojiChooser {
+    unbind "<Control>period";
+    unbind "<Control>semicolon";
+}
+
+entry,
+textview {
+		-gtk-key-bindings: DisableEmojiChooser;
+}
