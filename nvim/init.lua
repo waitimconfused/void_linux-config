@@ -14,3 +14,5 @@ vim.opt.linebreak = false
 vim.g.autoformat = true
 vim.opt.expandtab = false
 vim.opt.shiftwidth = 4
+vim.opt.tabstop = 4
+vim.opt.mousescroll = "ver:1,hor:1"
