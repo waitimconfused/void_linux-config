@@ -1,9 +1,5 @@
 #!/bin/bash
 
-sunsetr --background &>/dev/null
-
-sleep 1
-
 sunsetr status --json --follow | while IFS= read -r data; do
 
 	echo $data
