@@ -30,9 +30,9 @@ configuration {
 		sorting-method: "mtime";
 	}
 
-	calc {
-		display-name: "";
-	}
+	// calc {
+	// 	display-name: "";
+	// }
 
 	run {
 		display-name: "";
@@ -54,7 +54,7 @@ configuration {
 	modes: [
 		"drun",
 		"window",
-		"calc",
+		// "calc",
 		"filebrowser"
 	];
 }
